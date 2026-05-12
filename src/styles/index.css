@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6;
+  --color-secondary: #6b7280;
+  --color-background: #ffffff;
+  --color-surface: #f9fafb;
+  --color-text: #111827;
+
+  /* Dark mode variables can be used or we can just rely on tailwind's dark variant */
+}
+
+@layer base {
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #111827;
+  }
+  
+  .dark {
+    --bg-color: #111827;
+    --text-color: #f9fafb;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-[var(--bg-color)] text-[var(--text-color)] antialiased transition-colors duration-300;
+  }
+}

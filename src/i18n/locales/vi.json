@@ -1,0 +1,17 @@
+{
+  "home": {
+    "title": "Chào mừng đến với React Enterprise Base",
+    "description": "Một nền tảng React hiện đại, hiệu suất cao và dễ dàng mở rộng cho các dự án lớn."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "dashboard": "Bảng điều khiển"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "toggleTheme": "Đổi giao diện",
+    "switchLang": "English"
+  }
+}

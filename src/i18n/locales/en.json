@@ -1,0 +1,17 @@
+{
+  "home": {
+    "title": "Welcome to React Enterprise Base",
+    "description": "A modern, highly scalable, and performant React foundation for enterprise applications."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "dashboard": "Dashboard"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "toggleTheme": "Toggle Theme",
+    "switchLang": "Tiếng Việt"
+  }
+}
